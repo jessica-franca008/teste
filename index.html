@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProntosJá</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="phone-container">
+        <div class="phone">
+            <!-- TELA 1 - INÍCIO -->
+            <div id="screen1">
+                <div class="top">
+                    <img src="https://i.postimg.cc/wxGWpZzD/2025-08-24-16-54.png">
+                    <h1>PRONTOSJÁ</h1>
+                    <p>DELIVERY APP</p>
+                </div>
+                <div class="bottom">
+                    <button class="btn" onclick="showScreen('screen2')">Começar</button>
+                </div>
+            </div>
+            
+            <!-- TELA 2 - LOGIN -->
+            <div id="screen2">
+                <div class="header">
+                    <h1>PRONTOS<span>JÁ</span></h1>
+                    <div class="logo">🚚</div>
+                </div>
+                <div class="content">
+                    <button class="btn-login cliente" onclick="showScreen('screen3')">Entrar como cliente</button>
+                    <button class="btn-login empresa">Entrar como empresa</button>
+                    
+                    <!-- BOTÃO DO GOOGLE -->
+                    <button class="btn-login google-btn">
+                        <i class="bi bi-google"></i> Entrar com Google
+                    </button>
+                    
+                </div>
+                <div class="footer">
+                    <a>Continuar como visitante</a>
+                </div>
+            </div>
+            
+            <!-- TELA 3 - CADASTRO -->
+            <div id="screen3">
+                <div class="cadastro-header">
+                    <h1>PRONTOS<span>JÁ</span></h1>
+                    <h2>CADASTRO</h2>
+                </div>
+                <div class="form-container">
+                    <input type="text" placeholder="Nome completo">
+                    <input type="email" placeholder="Email">
+                    <input type="tel" placeholder="Número de telefone">
+                    <input type="text" placeholder="CEP">
+                    <input type="text" placeholder="Rua, número e complemento">
+                    <input type="text" placeholder="Bairro e cidade">
+                    <input type="password" placeholder="Senha">
+                    <button class="btn-cadastro" onclick="showScreen('screen4')">Cadastrar</button>
+                </div>
+            </div>
+            
+            <!-- TELA 4 - INÍCIO -->
+            <div id="screen4">
+                <div class="pedidos-topo">
+                    <div class="home-header">
+                        <div style="width:30px;"></div>
+                        <div class="home-endereco">📍 Rua Exemplo, 123</div>
+                        <div class="home-icones">
+                            <i class="bi bi-bell"></i>
+                            <i class="bi bi-chat-dots"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="container p-2 flex-grow-1">
+                    <h6 class="fw-bold text-danger">• Categorias</h6>
+                    <div class="row g-2 mb-2">
+                        <div class="col-6"><div class="categoria-btn"><i class="bi bi-egg-fried"></i>Restaurantes</div></div>
+                        <div class="col-6"><div class="categoria-btn"><i class="bi bi-hospital"></i>Farmácia</div></div>
+                        <div class="col-6"><div class="categoria-btn"><i class="bi bi-truck"></i>Encomendas</div></div>
+                        <div class="col-6"><div class="categoria-btn"><i class="bi bi-cart"></i>Mercado</div></div>
+                        <div class="col-6"><div class="categoria-btn"><i class="bi bi-cup-straw"></i>Bebidas</div></div>
+                    </div>
+                    <h6 class="fw-bold text-danger">• Outros</h6>
+                    <div class="row g-2 mb-3">
+                        <div class="col-4"><div class="outros-btn"><i class="bi bi-heart-fill text-danger"></i>Favoritos</div></div>
+                        <div class="col-4"><div class="outros-btn"><i class="bi bi-graph-up"></i>Recomendaç.</div></div>
+                        <div class="col-4"><div class="outros-btn"><i class="bi bi-cash-coin text-warning"></i>Promoções</div></div>
+                    </div>
+                </div>
+                <div class="menu-inferior">
+                    <button class="ativo"><i class="bi bi-house-door-fill"></i>Início</button>
+                    <button onclick="showScreen('screen8')"><i class="bi bi-search"></i>Buscar</button>
+                    <button onclick="showScreen('screen5')"><i class="bi bi-bag-fill"></i>Pedidos</button>
+                    <button onclick="showScreen('screen7')"><i class="bi bi-person-circle"></i>Perfil</button>
+                </div>
+            </div>
+            
+            <!-- TELA 5 - MEUS PEDIDOS -->
+            <div id="screen5">
+                <div class="pedidos-topo">MEUS PEDIDOS</div>
+                <div class="conteudo-pedidos">
+                    <div class="pedido-card">
+                        <img src="https://i.postimg.cc/1XhzhqhV/2025-08-24-14-36.png" alt="Hambúrguer">
+                        <div class="pedido-info">
+                            <h5>Hamburguer</h5>
+                            <p>Um suculento hambúrguer de carne com alface e molho.</p>
+                            <div class="mt-1">
+                                <span class="badge bg-danger">$15,99</span>
+                            </div>
+                            <button class="btn-chat mt-1" onclick="showScreen('screen6')"><i class="bi bi-chat-dots"></i> Chat com cliente</button>
+                        </div>
+                        <i class="bi bi-heart-fill favorito"></i>
+                    </div>
+                </div>
+                <div class="menu-inferior">
+                    <button onclick="showScreen('screen4')"><i class="bi bi-house-door-fill"></i>Início</button>
+                    <button onclick="showScreen('screen8')"><i class="bi bi-search"></i>Buscar</button>
+                    <button class="ativo"><i class="bi bi-bag-fill"></i>Pedidos</button>
+                    <button onclick="showScreen('screen7')"><i class="bi bi-person-circle"></i>Perfil</button>
+                </div>
+            </div>
+            
+            <!-- TELA 6 - CHAT SIMPLIFICADO SEM TELEFONE -->
+            <div id="screen6">
+                <!-- CABEÇALHO LIMPO -->
+                <div class="chat-header-limpo">
+                    <button class="btn-voltar" onclick="showScreen('screen5')">
+                        <i class="bi bi-arrow-left"></i>
+                    </button>
+                    <div class="chat-info-limpo">
+                        <img src="https://i.postimg.cc/9MKDXQKZ/2025-08-24-15-05.png" alt="Cliente" class="chat-foto">
+                        <div class="chat-detalhes-limpo">
+                            <h6 class="chat-nome">Mariana Santos</h6>
+                            <small class="chat-status">Cliente</small>
+                        </div>
+                    </div>
+                    <!-- SEM ÍCONE DE TELEFONE -->
+                </div>
+                
+                <!-- CORPO DO CHAT -->
+                <div class="chat-body" id="chat-body">
+                    <div class="msg msg-cliente">
+                        <img src="https://i.postimg.cc/9MKDXQKZ/2025-08-24-15-05.png" alt="Cliente">
+                        <div class="texto"><b>Boa tarde!</b> Você já está a caminho?</div>
+                        <span class="msg-hora">15:30</span>
+                    </div>
+                    <div class="msg msg-entregador">
+                        <i class="bi bi-person-circle fs-4"></i>
+                        <div class="texto">Sim, já estou indo! Previsão de chegada em 10 minutos</div>
+                        <span class="msg-hora">15:31</span>
+                    </div>
+                    <div class="msg msg-cliente">
+                        <img src="https://i.postimg.cc/9MKDXQKZ/2025-08-24-15-05.png" alt="Cliente">
+                        <div class="texto audio-message" onclick="playAudio(this)" data-audio-url="https://assets.mixkit.co/sfx/preview/mixkit-sci-fi-positive-notification-266.mp3">
+                            <i class="bi bi-play-fill"></i> 
+                            <span>Áudio</span>
+                            <div class="audio-duration">0:05</div>
+                        </div>
+                        <span class="msg-hora">15:32</span>
+                    </div>
+                    <div class="msg msg-entregador">
+                        <i class="bi bi-person-circle fs-4"></i>
+                        <div class="texto">Claro, vou deixar na portaria!</div>
+                        <span class="msg-hora">15:33</span>
+                    </div>
+                </div>
+                
+                <!-- RODAPÉ DO CHAT (SOMENTE MICROFONE + INPUT + ENVIAR) -->
+                <div class="chat-footer-limpo">
+                    <button class="audio-btn" onclick="toggleAudioRecording()">
+                        <i class="bi bi-mic-fill"></i>
+                    </button>
+                    <input type="text" id="message-input" placeholder="Digite sua mensagem...">
+                    <button class="chat-enviar-btn" onclick="sendMessage()">
+                        <i class="bi bi-send-fill"></i>
+                    </button>
+                </div>
+                
+                <!-- INDICADOR DE GRAVAÇÃO -->
+                <div id="recording-indicator" class="recording-indicator">
+                    <div class="recording-animation"></div>
+                    <span>Gravando áudio... Clique para enviar</span>
+                    <button onclick="stopAudioRecording()" class="stop-recording-btn">
+                        <i class="bi bi-stop-fill"></i>
+                    </button>
+                </div>
+                
+                <!-- MENU INFERIOR -->
+                <div class="menu-inferior">
+                    <button onclick="showScreen('screen4')"><i class="bi bi-house-door-fill"></i>Início</button>
+                    <button onclick="showScreen('screen8')"><i class="bi bi-search"></i>Buscar</button>
+                    <button onclick="showScreen('screen5')"><i class="bi bi-bag-fill"></i>Pedidos</button>
+                    <button onclick="showScreen('screen7')"><i class="bi bi-person-circle"></i>Perfil</button>
+                </div>
+            </div>
+            
+            <!-- TELA 7 - PERFIL -->
+            <div id="screen7">
+                <div class="top-bar">
+                    <div class="d-flex align-items-center">
+                        <img src="https://i.postimg.cc/9MKDXQKZ/2025-08-24-15-05.png" alt="Foto perfil">
+                        <span>Mariana - Cliente</span>
+                    </div>
+                    <div>
+                        <i class="bi bi-bell mx-2"></i>
+                        <i class="bi bi-chat-dots mx-2"></i>
+                        <i class="bi bi-list mx-2"></i>
+                    </div>
+                </div>
+                <div class="user-info">
+                    <p>(89) 994856218</p>
+                    <p>Rua Projetada<br>
+                       132 Quadra 5, Casa 15<br>
+                       Bairro Pantanal<br>
+                       Picos - PI<br>
+                       CEP: 64605500</p>
+                </div>
+                <div class="options-list">
+                    <div class="item"><i class="bi bi-gear-fill"></i> Configuração</div>
+                    <div class="item" onclick="showEditProfile()"><i class="bi bi-pencil-square"></i> Editar perfil</div>
+                    <div class="item"><i class="bi bi-file-text"></i> Termos de uso</div>
+                    <div class="item"><i class="bi bi-wallet2"></i> Forma de pagamento</div>
+                </div>
+                <div class="menu-inferior">
+                    <button onclick="showScreen('screen4')"><i class="bi bi-house-door-fill"></i>Início</button>
+                    <button onclick="showScreen('screen8')"><i class="bi bi-search"></i>Buscar</button>
+                    <button onclick="showScreen('screen5')"><i class="bi bi-bag-fill"></i>Pedidos</button>
+                    <button class="ativo"><i class="bi bi-person-circle"></i>Perfil</button>
+                </div>
+            </div>
+
+            <!-- TELA 9 - EDITAR PERFIL -->
+            <div id="screen9">
+                <div class="top-bar">
+                    <div class="d-flex align-items-center">
+                        <button class="btn-back" onclick="showScreen('screen7')">
+                            <i class="bi bi-arrow-left"></i>
+                        </button>
+                        <span class="ms-2">Editar Perfil</span>
+                    </div>
+                    <div>
+                        <button class="btn-save" onclick="saveProfile()">Salvar</button>
+                    </div>
+                </div>
+                <div class="profile-picture-section">
+                    <div class="profile-picture-container">
+                        <img src="https://i.postimg.cc/9MKDXQKZ/2025-08-24-15-05.png" alt="Foto perfil" id="profile-picture">
+                        <button class="btn-change-photo" onclick="changeProfilePicture()">
+                            <i class="bi bi-camera-fill"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="edit-form-container">
+                    <div class="form-group">
+                        <label for="edit-name">Nome completo</label>
+                        <input type="text" id="edit-name" placeholder="Digite seu nome completo" value="Mariana">
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-phone">Telefone</label>
+                        <input type="tel" id="edit-phone" placeholder="Digite seu telefone" value="(89) 994856218">
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-email">Email</label>
+                        <input type="email" id="edit-email" placeholder="Digite seu email" value="mariana@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-cep">CEP</label>
+                        <input type="text" id="edit-cep" placeholder="Digite seu CEP" value="64605500" onblur="searchCEP(this.value)">
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-address">Endereço</label>
+                        <input type="text" id="edit-address" placeholder="Rua, número e complemento" value="Rua Projetada, 132 Quadra 5, Casa 15">
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-neighborhood">Bairro e Cidade</label>
+                        <input type="text" id="edit-neighborhood" placeholder="Bairro e cidade" value="Bairro Pantanal, Picos - PI">
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-password">Nova Senha (opcional)</label>
+                        <input type="password" id="edit-password" placeholder="Digite uma nova senha">
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-confirm-password">Confirmar Nova Senha</label>
+                        <input type="password" id="edit-confirm-password" placeholder="Confirme a nova senha">
+                    </div>
+                </div>
+                <div class="menu-inferior">
+                    <button onclick="showScreen('screen4')"><i class="bi bi-house-door-fill"></i>Início</button>
+                    <button onclick="showScreen('screen8')"><i class="bi bi-search"></i>Buscar</button>
+                    <button onclick="showScreen('screen5')"><i class="bi bi-bag-fill"></i>Pedidos</button>
+                    <button onclick="showScreen('screen7')"><i class="bi bi-person-circle"></i>Perfil</button>
+                </div>
+            </div>
+            
+            <!-- TELA 8 - BUSCAR -->
+            <div id="screen8">
+                <div class="pedidos-topo">
+                    <div class="search-header">
+                        <div class="search-back" onclick="showScreen('screen4')">
+                            <i class="bi bi-arrow-left"></i>
+                        </div>
+                        <div class="search-title">Buscar</div>
+                        <div class="search-icones">
+                            <i class="bi bi-bell"></i>
+                            <i class="bi bi-chat-dots"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="search-container">
+                    <div class="search-bar">
+                        <i class="bi bi-search"></i>
+                        <input type="text" placeholder="Tem algo em mente?" class="search-input">
+                    </div>
+                </div>
+                <div class="search-content">
+                    <div class="search-section">
+                        <h6 class="section-title">Categorias populares</h6>
+                        <div class="categories-grid">
+                            <div class="category-item">
+                                <div class="category-icon">
+                                    <i class="bi bi-egg-fried"></i>
+                                </div>
+                                <span>Restaurantes</span>
+                            </div>
+                            <div class="category-item">
+                                <div class="category-icon">
+                                    <i class="bi bi-cart"></i>
+                                </div>
+                                <span>Mercado</span>
+                            </div>
+                            <div class="category-item">
+                                <div class="category-icon">
+                                    <i class="bi bi-hospital"></i>
+                                </div>
+                                <span>Farmácia</span>
+                            </div>
+                            <div class="category-item">
+                                <div class="category-icon">
+                                    <i class="bi bi-cup-straw"></i>
+                                </div>
+                                <span>Bebidas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-inferior">
+                    <button onclick="showScreen('screen4')"><i class="bi bi-house-door-fill"></i>Início</button>
+                    <button class="ativo"><i class="bi bi-search"></i>Buscar</button>
+                    <button onclick="showScreen('screen5')"><i class="bi bi-bag-fill"></i>Pedidos</button>
+                    <button onclick="showScreen('screen7')"><i class="bi bi-person-circle"></i>Perfil</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
